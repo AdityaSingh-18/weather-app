@@ -37,13 +37,13 @@ export const HomeScreen = () => {
     return (
         <ImageBackground
             source={require("../assets/weather-image.jpg")}
-            resizeMode="contain"
+            resizeMode="cover"
             blurRadius={details ? 2 : 0}
             className="flex-1"
         >
             <StatusBar style="light" />
 
-            <View className="absolute inset-0 bg-black/45" />
+            <View className="absolute inset-0 bg-black/25" />
 
             <SafeAreaView edges={["top", "bottom"]} className="flex-1">
                 <KeyboardAvoidingView
