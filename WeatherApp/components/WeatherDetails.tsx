@@ -18,7 +18,6 @@ type WeatherDetailsProps = {
     setDetails: React.Dispatch<React.SetStateAction<WeatherDetailsType | null>>;
 };
 
-const apiKey = process.env.EXPO_OPENWEATHER_API_KEY;
 
 export default function WeatherDetails({
     city,
@@ -28,7 +27,9 @@ export default function WeatherDetails({
 }: WeatherDetailsProps) {
     const [error, setError] = useState<string | null>(null);
     const [loading, setLoading] = useState(false);
-
+    
+    const apiKey = process.env.EXPO_PUBLIC_OPENWEATHER_API_KEY;
+    
     useEffect(() => {
         async function fetchWeather() {
             if (!city.trim()) {

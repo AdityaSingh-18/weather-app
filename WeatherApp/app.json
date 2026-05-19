@@ -9,7 +9,17 @@
     "experiments": {
       "tsconfigPaths": true
     },
-    "plugins": [],
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0EA5E9",
+          "image": "./assets/splash.png",
+          "resizeMode": "cover",
+          "imageWidth": 1080
+        }
+      ]
+    ],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -29,7 +39,7 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "adityasingh_81.waetherApp"
+      "package": "com.adityasingh81.weatherapp"
     },
     "extra": {
       "eas": {
